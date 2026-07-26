@@ -1,0 +1,22 @@
+DAVID MILLER
+Email: david.miller@projectworks.com
+Phone: +1-415-555-0149
+Location: New York, NY
+
+PROFESSIONAL SUMMARY
+Experienced Project Manager with 5+ years of expertise leading Agile product development, cross-functional collaboration, and software delivery.
+
+SKILLS
+Project Management, Agile, Scrum, Jira, Leadership, Communication, Time Management, Problem Solving, Risk Management, Python, SQL
+
+WORK EXPERIENCE
+Project Manager at Apex Enterprise (Feb 2021 - Present)
+- Managed cross-functional engineering teams delivering cloud enterprise software on schedule.
+- Standardized Agile sprint rituals and improved team delivery velocity by 25%.
+
+Scrum Master at NextGen Tech (May 2018 - Jan 2021)
+- Facilitated daily standups, sprint planning, and retrospective meetings for 3 engineering squads.
+
+EDUCATION
+Bachelor of Business Administration (BBA)
+New York University | 2014 - 2018
